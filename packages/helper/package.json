@@ -32,7 +32,7 @@
   "dependencies": {
     "@babel/template": "^8.1.2",
     "camelcase": "^6.3.0",
-    "dtsgenerator": "^4.0.2",
+    "dtsgenerator": "^4.0.3",
     "prettier": "^3.10.2",
     "signale": "^1.4.0"
   }
